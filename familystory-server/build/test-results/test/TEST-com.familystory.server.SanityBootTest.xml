@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.familystory.server.SanityBootTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-04T12:17:13.733Z" hostname="DESKTOP-ECV02KQ" time="0.225">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.familystory.server.SanityBootTest" time="0.225"/>
+  <system-out><![CDATA[Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+21:17:10.354 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.familystory.server.SanityBootTest]: SanityBootTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:17:10.400 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.familystory.server.FamilystoryServerApplication for test class com.familystory.server.SanityBootTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+?[32m :: Spring Boot :: ?[39m              ?[2m (v3.3.3)?[0;39m
+
+?[2m2025-09-04T21:17:10.669+09:00?[0;39m ?[32m INFO?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36mcom.familystory.server.SanityBootTest   ?[0;39m ?[2m:?[0;39m Starting SanityBootTest using Java 21.0.8 with PID 7008 (started by symon in C:\Users\symon\Desktop\PROJECT_FILES\familystory-beta-v1\familystory-server)
+?[2m2025-09-04T21:17:10.670+09:00?[0;39m ?[32m INFO?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36mcom.familystory.server.SanityBootTest   ?[0;39m ?[2m:?[0;39m No active profile set, falling back to 1 default profile: "default"
+?[2m2025-09-04T21:17:11.105+09:00?[0;39m ?[32m INFO?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36m.s.d.r.c.RepositoryConfigurationDelegate?[0;39m ?[2m:?[0;39m Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+?[2m2025-09-04T21:17:11.177+09:00?[0;39m ?[32m INFO?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36m.s.d.r.c.RepositoryConfigurationDelegate?[0;39m ?[2m:?[0;39m Finished Spring Data repository scanning in 66 ms. Found 3 JPA repository interfaces.
+?[2m2025-09-04T21:17:11.571+09:00?[0;39m ?[32m INFO?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36mo.hibernate.jpa.internal.util.LogHelper ?[0;39m ?[2m:?[0;39m HHH000204: Processing PersistenceUnitInfo [name: default]
+?[2m2025-09-04T21:17:11.632+09:00?[0;39m ?[32m INFO?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36morg.hibernate.Version                   ?[0;39m ?[2m:?[0;39m HHH000412: Hibernate ORM core version 6.5.2.Final
+?[2m2025-09-04T21:17:11.649+09:00?[0;39m ?[32m INFO?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36mo.h.c.internal.RegionFactoryInitiator   ?[0;39m ?[2m:?[0;39m HHH000026: Second-level cache disabled
+?[2m2025-09-04T21:17:11.803+09:00?[0;39m ?[32m INFO?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36mo.s.o.j.p.SpringPersistenceUnitInfo     ?[0;39m ?[2m:?[0;39m No LoadTimeWeaver setup: ignoring JPA class transformer
+?[2m2025-09-04T21:17:11.817+09:00?[0;39m ?[32m INFO?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36mcom.zaxxer.hikari.HikariDataSource      ?[0;39m ?[2m:?[0;39m HikariPool-1 - Starting...
+?[2m2025-09-04T21:17:11.898+09:00?[0;39m ?[32m INFO?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36mcom.zaxxer.hikari.pool.HikariPool       ?[0;39m ?[2m:?[0;39m HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:familystory user=SA
+?[2m2025-09-04T21:17:11.899+09:00?[0;39m ?[32m INFO?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36mcom.zaxxer.hikari.HikariDataSource      ?[0;39m ?[2m:?[0;39m HikariPool-1 - Start completed.
+?[2m2025-09-04T21:17:11.910+09:00?[0;39m ?[33m WARN?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36morg.hibernate.orm.deprecation           ?[0;39m ?[2m:?[0;39m HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+?[2m2025-09-04T21:17:12.356+09:00?[0;39m ?[32m INFO?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36mo.h.e.t.j.p.i.JtaPlatformInitiator      ?[0;39m ?[2m:?[0;39m HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+?[2m2025-09-04T21:17:12.386+09:00?[0;39m ?[32m INFO?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36mj.LocalContainerEntityManagerFactoryBean?[0;39m ?[2m:?[0;39m Initialized JPA EntityManagerFactory for persistence unit 'default'
+?[2m2025-09-04T21:17:12.726+09:00?[0;39m ?[32m INFO?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36mo.s.d.j.r.query.QueryEnhancerFactory    ?[0;39m ?[2m:?[0;39m Hibernate is in classpath; If applicable, HQL parser will be used.
+?[2m2025-09-04T21:17:13.242+09:00?[0;39m ?[33m WARN?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36mJpaBaseConfiguration$JpaWebConfiguration?[0;39m ?[2m:?[0;39m spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+?[2m2025-09-04T21:17:13.279+09:00?[0;39m ?[33m WARN?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36m.s.s.UserDetailsServiceAutoConfiguration?[0;39m ?[2m:?[0;39m 
+
+Using generated security password: 79908b8e-7cf0-4405-b0e6-ea80f1fe4122
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+?[2m2025-09-04T21:17:13.303+09:00?[0;39m ?[32m INFO?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36mr$InitializeUserDetailsManagerConfigurer?[0;39m ?[2m:?[0;39m Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+?[2m2025-09-04T21:17:13.716+09:00?[0;39m ?[32m INFO?[0;39m ?[35m7008?[0;39m ?[2m---?[0;39m ?[2m[familystory-server] [    Test worker]?[0;39m ?[2m?[0;39m?[36mcom.familystory.server.SanityBootTest   ?[0;39m ?[2m:?[0;39m Started SanityBootTest in 3.212 seconds (process running for 3.921)
+]]></system-out>
+  <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (C:\Users\symon\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.14.19\154da3a65b4f4a909d3e5bdec55d1b2b4cbb6ce1\byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>
